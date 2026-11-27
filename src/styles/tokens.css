@@ -1,0 +1,20 @@
+:root {
+  /* Colour: carried over from the current site */
+  --green: #3a8567;
+  --green-ink: #2b6a51;
+  --forest: #223f34;
+  --ink: #16221d;
+  --muted: #5f6f67;
+  --line: #dde6e0;
+  --paper: #f5f8f6;
+  --mint: #9bd7bd;
+
+  /* Type */
+  --font-body: 'Hanken Grotesk', system-ui, sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+
+  /* Layout */
+  --wrap: 1160px;
+  --radius-panel: 20px;
+  --radius-field: 10px;
+}
