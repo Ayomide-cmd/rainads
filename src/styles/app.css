@@ -1,5 +1,5 @@
 
-/* RESET */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -141,7 +141,7 @@ h3 {
   outline-offset: 3px;
 }
 
-/* NAVIGATION */
+
 .nav {
   position: sticky;
   top: 0;
@@ -322,7 +322,7 @@ h3 {
   transition: width .8s cubic-bezier(.22, 1, .36, 1);
 }
 
-/* ACTIVITY FEED */
+
 .feed {
   display: grid;
   align-content: start;
